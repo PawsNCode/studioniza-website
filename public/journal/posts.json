@@ -813,5 +813,230 @@
     "slug": "remove-blogs-from-shopify-url",
     "title": "How to Remove /blogs/ From Shopify Blog URLs (and Whether You Should Bother)",
     "url": "/journal/remove-blogs-from-shopify-url/"
+  },
+  {
+    "slug": "shopify-seo-title-vs-product-title",
+    "title": "Shopify SEO Title vs Product Title vs H1: Which One Google Shows, and How to Set Each",
+    "url": "/journal/shopify-seo-title-vs-product-title/"
+  },
+  {
+    "slug": "shopify-chatbot-app-pricing-2026",
+    "title": "Shopify Chatbot App Pricing in 2026: Every Major App's Plans, Per Store or Per Account",
+    "url": "/journal/shopify-chatbot-app-pricing-2026/"
+  },
+  {
+    "slug": "review-requests-not-sending",
+    "title": "Review Requests Not Sending? Judge.me, Loox, and Yotpo Troubleshooting for Emails, Stars, and Missing Reviews",
+    "url": "/journal/review-requests-not-sending/"
+  },
+  {
+    "slug": "google-spam-update-shopify-blog-checks",
+    "title": "Google's August 2026 Spam Update Dropped 1 in 6 Top-10 Pages: The Shopify Blog Checks to Run Before You Publish Again",
+    "url": "/journal/google-spam-update-shopify-blog-checks/"
+  },
+  {
+    "slug": "shopify-product-page-ai-traffic",
+    "title": "Shopify Product Pages for AI Traffic: Why Half of AI Visits Land There and What to Put Above the Fold",
+    "url": "/journal/shopify-product-page-ai-traffic/"
+  },
+  {
+    "slug": "shopify-inbox-gdpr-eu",
+    "title": "Shopify Inbox, GDPR, and EU Customers: What the AI Agent Stores, What to Disclose, and the Privacy Policy Lines to Add",
+    "url": "/journal/shopify-inbox-gdpr-eu/"
+  },
+  {
+    "slug": "trustpilot-vs-judge-me-shopify",
+    "title": "Trustpilot vs Judge.me for Shopify: Company Reviews or Product Reviews, and Do You Need Both?",
+    "url": "/journal/trustpilot-vs-judge-me-shopify/"
+  },
+  {
+    "slug": "november-december-content-calendar-shopify",
+    "title": "November and December Content Calendar for Shopify: 16 Dated Posts From Pre-Black-Friday to Post-Christmas Returns",
+    "url": "/journal/november-december-content-calendar-shopify/"
+  },
+  {
+    "slug": "shopify-webp-vs-jpg-variant-images",
+    "title": "WebP vs JPG on Shopify, Duplicate Variant Images, and Google Image Listings: The Image Questions Owners Actually Ask",
+    "url": "/journal/shopify-webp-vs-jpg-variant-images/"
+  },
+  {
+    "slug": "support-after-ai-agent-checkout",
+    "title": "When the Customer Never Sees Your Store: Who Answers Support Questions After an AI Agent Checkout?",
+    "url": "/journal/support-after-ai-agent-checkout/"
+  },
+  {
+    "slug": "do-reviews-help-shopify-seo",
+    "title": "Do Product Reviews Help Shopify SEO? What Google Actually Reads, and the Setup That Makes Reviews Count",
+    "url": "/journal/do-reviews-help-shopify-seo/"
+  },
+  {
+    "slug": "comparison-posts-ai-citations-case-study",
+    "title": "Why Our Comparison Posts Got 96 Copilot Citations: The Format That AI Engines Quote, With the Data",
+    "url": "/journal/comparison-posts-ai-citations-case-study/"
+  },
+  {
+    "slug": "shopify-internal-link-tools",
+    "title": "Shopify Internal Link Tools Compared: Do You Need an App, or Just Related Products and a Blog Block?",
+    "url": "/journal/shopify-internal-link-tools/"
+  },
+  {
+    "slug": "chatbot-vs-faq-page-vs-knowledge-base",
+    "title": "Chatbot vs FAQ Page vs Knowledge Base App: Which One Answers Shoppers on Shopify in 2026 (and Which One AI Agents Read)",
+    "url": "/journal/chatbot-vs-faq-page-vs-knowledge-base/"
+  },
+  {
+    "slug": "new-domain-shopify-seo-first-90-days",
+    "title": "Shopify SEO on a Brand-New Domain: What the First 90 Days Actually Look Like",
+    "url": "/journal/new-domain-shopify-seo-first-90-days/"
+  },
+  {
+    "slug": "chatbot-made-to-order-shopify",
+    "title": "Chatbot Answers for Made-to-Order Shops: Processing Times, Rush Requests, and 'Where Is My Order?'",
+    "url": "/journal/chatbot-made-to-order-shopify/"
+  },
+  {
+    "slug": "reviews-one-of-a-kind-products",
+    "title": "Reviews for One-of-a-Kind Products: Where They Go When the Item Sells Out Forever",
+    "url": "/journal/reviews-one-of-a-kind-products/"
+  },
+  {
+    "slug": "shopify-about-page-maker-story",
+    "title": "The Shopify About Page for Makers: The Story Structure That Answers Buyer Questions",
+    "url": "/journal/shopify-about-page-maker-story/"
+  },
+  {
+    "slug": "handmade-product-descriptions-shopify",
+    "title": "Handmade Product Descriptions on Shopify: Materials, Dimensions, and Care (What Google and AI Read)",
+    "url": "/journal/handmade-product-descriptions-shopify/"
+  },
+  {
+    "slug": "custom-order-requests-shopify",
+    "title": "Custom Order Requests on Shopify: Form, Chatbot, or Inbox? The Setup for a One-Person Shop",
+    "url": "/journal/custom-order-requests-shopify/"
+  },
+  {
+    "slug": "reviews-digital-products-shopify",
+    "title": "How to Get Reviews for Digital Downloads on Shopify When There Is No Delivery Date",
+    "url": "/journal/reviews-digital-products-shopify/"
+  },
+  {
+    "slug": "care-instructions-page-handmade",
+    "title": "The Care and Materials Page: Why Handmade Shops Need One, and Why AI Answers Quote It",
+    "url": "/journal/care-instructions-page-handmade/"
+  },
+  {
+    "slug": "shopify-processing-time-made-to-order",
+    "title": "Shopify Processing Times for Made-to-Order Items: Shipping Profiles, Delivery Dates, and Google",
+    "url": "/journal/shopify-processing-time-made-to-order/"
+  },
+  {
+    "slug": "payhip-vs-shopify-digital-downloads",
+    "title": "Payhip vs Shopify for Digital Downloads: Fees, Delivery, Tax, and SEO for a Printables Shop",
+    "url": "/journal/payhip-vs-shopify-digital-downloads/"
+  },
+  {
+    "slug": "reviews-personalized-orders",
+    "title": "Reviews on Personalized Orders: Handling 'Not What I Expected' When the Buyer Approved the Proof",
+    "url": "/journal/reviews-personalized-orders/"
+  },
+  {
+    "slug": "shopify-gift-guide-page",
+    "title": "A Gift Guide Page on a Small Shopify Store: Build One Page That Ranks Every Year",
+    "url": "/journal/shopify-gift-guide-page/"
+  },
+  {
+    "slug": "shopify-markets-small-makers",
+    "title": "Selling Internationally on Shopify as a Small Maker: Markets, Currencies, and Duties Explained",
+    "url": "/journal/shopify-markets-small-makers/"
+  },
+  {
+    "slug": "chatbot-digital-download-support",
+    "title": "'I Never Got My Download': Chatbot and Email Answers for Digital Product Support on Shopify",
+    "url": "/journal/chatbot-digital-download-support/"
+  },
+  {
+    "slug": "big-cartel-vs-shopify-makers",
+    "title": "Big Cartel vs Shopify for Makers Leaving Etsy: Fees, AI Shield, Digital Products, and Growth Room",
+    "url": "/journal/big-cartel-vs-shopify-makers/"
+  },
+  {
+    "slug": "blog-or-newsletter-first-small-shop",
+    "title": "Blog or Email Newsletter First? The Order That Works for a Small Shop With No Audience Yet",
+    "url": "/journal/blog-or-newsletter-first-small-shop/"
+  },
+  {
+    "slug": "small-shopify-site-structure",
+    "title": "Site Structure for a Shopify Store Under 100 Products: Menus, Collections, and Internal Links",
+    "url": "/journal/small-shopify-site-structure/"
+  },
+  {
+    "slug": "etsy-ai-terms-december-16",
+    "title": "Etsy's December 16 AI Terms Explained: What Changes, What Closing Your Shop Does, and Your Real Options",
+    "url": "/journal/etsy-ai-terms-december-16/"
+  },
+  {
+    "slug": "etsy-to-shopify-migration-guide",
+    "title": "How to Move From Etsy to Shopify in 2026: The Complete Migration Guide From Someone Who Sells on Both",
+    "url": "/journal/etsy-to-shopify-migration-guide/"
+  },
+  {
+    "slug": "export-etsy-shop-data-before-closing",
+    "title": "Before You Close Your Etsy Shop: Export Your Listings, Orders, Reviews, and Photos (Step by Step)",
+    "url": "/journal/export-etsy-shop-data-before-closing/"
+  },
+  {
+    "slug": "close-etsy-or-keep-both",
+    "title": "Close Your Etsy Shop or Keep Both? A Decision Table for Makers Weighing the New Terms",
+    "url": "/journal/close-etsy-or-keep-both/"
+  },
+  {
+    "slug": "etsy-vs-shopify-fees-2026",
+    "title": "Etsy Fees vs Shopify Fees in 2026: The Real Cost Table at $500, $2,000, and $5,000 a Month",
+    "url": "/journal/etsy-vs-shopify-fees-2026/"
+  },
+  {
+    "slug": "etsy-reviews-to-shopify",
+    "title": "Can You Move Your Etsy Reviews to Shopify? What Importer Apps Do, What They Cannot, and the FTC Lines",
+    "url": "/journal/etsy-reviews-to-shopify/"
+  },
+  {
+    "slug": "shopify-ai-terms-vs-etsy",
+    "title": "Is Shopify Any Better on AI? Shopify's Terms, Catalog, and Agentic Storefronts Compared With Etsy's New Terms",
+    "url": "/journal/shopify-ai-terms-vs-etsy/"
+  },
+  {
+    "slug": "tell-etsy-customers-you-moved",
+    "title": "How to Tell Your Etsy Customers You Moved Without Breaking Etsy's Rules",
+    "url": "/journal/tell-etsy-customers-you-moved/"
+  },
+  {
+    "slug": "first-bfcm-after-etsy",
+    "title": "Your First Black Friday Off Etsy: The Support, Returns, and Tax Jobs Etsy Used to Do for You",
+    "url": "/journal/first-bfcm-after-etsy/"
+  },
+  {
+    "slug": "etsy-alternatives-compared",
+    "title": "Etsy Alternatives for Makers in 2026: Shopify, Big Cartel, Squarespace, and Payhip Compared Honestly",
+    "url": "/journal/etsy-alternatives-compared/"
+  },
+  {
+    "slug": "etsy-to-shopify-traffic",
+    "title": "Etsy Gave You Shoppers. Shopify Will Not. Where Your First 100 Visitors Actually Come From",
+    "url": "/journal/etsy-to-shopify-traffic/"
+  },
+  {
+    "slug": "etsy-messages-to-shopify-inbox",
+    "title": "From Etsy Messages to Shopify Inbox: Handling Buyer Questions and Custom Requests After the Move",
+    "url": "/journal/etsy-messages-to-shopify-inbox/"
+  },
+  {
+    "slug": "etsy-titles-to-shopify-seo-titles",
+    "title": "Etsy Titles Do Not Work on Shopify: Rewriting 140-Character Listing Titles for Google (With 10 Examples)",
+    "url": "/journal/etsy-titles-to-shopify-seo-titles/"
+  },
+  {
+    "slug": "judge-me-import-etsy-reviews",
+    "title": "Judge.me for Ex-Etsy Sellers: Importing, Labeling, and Collecting Reviews in Week One",
+    "url": "/journal/judge-me-import-etsy-reviews/"
   }
 ]
