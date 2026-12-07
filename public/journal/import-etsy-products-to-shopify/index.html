@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Import Etsy Products to Shopify (Step by Step)</title>
+<meta name="description" content="How to import Etsy products to Shopify: the free Store Migration app, the CSV route for variations, and the checks to run before you publish.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://studioniza.com/journal/import-etsy-products-to-shopify/">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="48x48" href="/images/studio-niza-favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/studio-niza-favicon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/images/studio-niza-favicon.png">
+<link rel="shortcut icon" type="image/png" href="/images/studio-niza-favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/studio-niza-favicon.png">
+<meta property="og:title" content="How to Import Etsy Products to Shopify: The Store Migration App, the CSV Route, and the Cleanup Nobody Mentions">
+<meta property="og:description" content="Import your Etsy listings into Shopify with the free app or a CSV, then fix what never comes across cleanly.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://studioniza.com/journal/import-etsy-products-to-shopify/">
+<meta property="og:site_name" content="Studio Niza">
+<meta property="og:image" content="https://studioniza.com/journal/import-etsy-products-to-shopify/import-etsy-products-to-shopify.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to Import Etsy Products to Shopify by Studio Niza">
+<meta property="article:published_time" content="2026-12-07T10:00:00+08:00">
+<meta property="article:author" content="Niza Ravelo">
+<meta property="article:author" content="Studio Niza">
+<meta property="article:section" content="SEO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Import Etsy Products to Shopify: The Store Migration App, the CSV Route, and the Cleanup Nobody Mentions">
+<meta name="twitter:description" content="Import Etsy products to Shopify, then fix the variants, stock, and photos.">
+<meta name="twitter:image" content="https://studioniza.com/journal/import-etsy-products-to-shopify/import-etsy-products-to-shopify.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://studioniza.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Journal", "item": "https://studioniza.com/journal/"},
+    {"@type": "ListItem", "position": 3, "name": "Import Etsy Products to Shopify", "item": "https://studioniza.com/journal/import-etsy-products-to-shopify/"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Import Etsy Products to Shopify: The Store Migration App, the CSV Route, and the Cleanup Nobody Mentions",
+  "description": "A step-by-step guide, dated December 7, 2026, for Etsy sellers moving to Shopify: how to export the Etsy listings CSV, import it with Shopify's free Store Migration app or a reformatted product CSV, handle variations, and check prices, stock, photos, and SEO fields before publishing.",
+  "image": "https://studioniza.com/journal/import-etsy-products-to-shopify/import-etsy-products-to-shopify.png",
+  "author": {"@id": "https://studioniza.com/#niza-ravelo"},
+  "publisher": {"@id": "https://studioniza.com/#organization"},
+  "datePublished": "2026-12-07T10:00:00+08:00",
+  "dateModified": "2026-12-07T10:00:00+08:00",
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://studioniza.com/journal/import-etsy-products-to-shopify/"}
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://studioniza.com/#organization",
+  "name": "Studio Niza",
+  "alternateName": "Studio Niza Shopify Growth Studio",
+  "url": "https://studioniza.com/",
+  "description": "A solo Shopify growth studio offering four services: SEO and GEO, blog content writing, AI chatbots, and reviews management. Philippines-based, working with Shopify owners worldwide.",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://studioniza.com/images/studio-niza-logo-wide.png",
+    "width": 1200,
+    "height": 400
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "Niza Ravelo",
+    "url": "https://studioniza.com/about/"
+  },
+  "foundingDate": "2026",
+  "areaServed": {"@type": "Place", "name": "Worldwide"},
+  "address": {"@type": "PostalAddress", "addressCountry": "PH"},
+  "email": "contact@studioniza.com",
+  "image": "https://studioniza.com/images/studio-niza-home.png"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://studioniza.com/journal/import-etsy-products-to-shopify/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the Shopify Store Migration app free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Shopify's Store Migration app is free and made by Shopify, as of December 7, 2026. It accepts the listings CSV you download from Etsy without edits, imports the products as drafts, and gives you a report of anything it could not bring across."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to import Etsy products to Shopify?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The import itself usually takes minutes for a small shop. The work is before and after it: reformatting variations if you use the CSV route, then checking prices, stock, photos, and descriptions. For a shop with 30 to 60 listings, plan a full day for the import and the checks together."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will importing my products to Shopify change my Etsy shop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Downloading the listings CSV and importing it into Shopify does not change, close, or hide anything on Etsy. Your Etsy listings stay live until you deactivate them or close the shop yourself, so you can import first and decide about Etsy later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I import sold-out or expired Etsy listings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not directly. Etsy's listings CSV only includes listings that are currently for sale. You can renew the listings you want before exporting, which costs a listing fee each and resets variation quantities to 1, or add those products to Shopify by hand."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do my digital download files come across when I import from Etsy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The listings CSV carries the text, prices, tags, and image links, but not the files buyers download. Upload your original files to a digital downloads app on Shopify and attach them to each imported product before you publish."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I import everything or start with my best sellers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with the listings that sold in the last 12 months. A migration is a good moment to leave out old, low-selling listings, and a smaller catalog is faster to check properly. You can always import more later with a second CSV."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --magenta: #801D5C;
+  --magenta-soft: #FFF4FB;
+  --black: #000000;
+  --dark-gray: #444444;
+  --gray: #ABABAB;
+  --gray-line: #E8E8E8;
+  --white: #FFFFFF;
+  --pink: #CD81A9;
+  --old-rose: #BA99A2;
+  --brown: #AF8A8F;
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --container: 1200px;
+  --container-narrow: 720px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--dark-gray);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+.container { max-width: var(--container); margin: 0 auto; padding: 0 32px; }
+.container-narrow { max-width: var(--container-narrow); margin: 0 auto; padding: 0 32px; }
+@media (max-width: 640px) { .container, .container-narrow { padding: 0 24px; } }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; color: var(--black); letter-spacing: -0.01em; }
+p { color: var(--dark-gray); }
+a { color: var(--magenta); cursor: pointer; text-decoration: none; transition: opacity 0.2s; }
+a:hover { opacity: 0.7; }
+.label {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--magenta);
+}
+
+/* NAV - matches homepage exactly */
+.nav { position: sticky; top: 0; z-index: 100; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--gray-line); }
+.nav-inner { max-width: var(--container); margin: 0 auto; padding: 20px 32px; display: flex; align-items: center; justify-content: space-between; }
+.nav-brand { cursor: pointer; display: flex; align-items: center; }
+.nav-brand img { height: 56px; width: auto; display: block; }
+@media (max-width: 640px) { .nav-brand img { height: 44px; } }
+.nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+.nav-links li { position: relative; }
+.nav-links a, .nav-trigger { font-family: var(--sans); font-size: 0.9375rem; font-weight: 500; color: var(--black); cursor: pointer; background: none; border: none; padding: 6px 12px; border-radius: 6px; display: flex; align-items: center; gap: 4px; transition: color 0.15s ease, background 0.15s ease; }
+.nav-links a:hover, .nav-trigger:hover { color: #c02e80; background: #fff4fb; }
+.nav-links li:hover > .nav-trigger { color: #c02e80; background: #fff4fb; }
+.nav-links a.active { color: var(--magenta); }
+.nav-cta { font-family: var(--sans); font-size: 0.9375rem; font-weight: 500; color: var(--magenta) !important; }
+.nav-dropdown { position: absolute; top: 100%; left: -16px; padding-top: 12px; min-width: 240px; display: none; flex-direction: column; gap: 2px; }
+.nav-dropdown-inner { background: var(--white); border: 1px solid var(--gray-line); border-radius: 10px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06); padding: 8px; display: flex; flex-direction: column; gap: 2px; }
+.nav-links li:hover .nav-dropdown { display: flex; }
+.nav-dropdown a { display: block; padding: 10px 14px; border-radius: 6px; color: var(--black); font-size: 0.9375rem; transition: background 0.15s; }
+.nav-dropdown a:hover { background: #fff4fb; color: #c02e80; opacity: 1; }
+.nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+.nav-toggle span { display: block; width: 22px; height: 1.5px; background: var(--black); margin: 5px 0; transition: all 0.3s; }
+@media (max-width: 900px) {
+  .nav-toggle { display: block; }
+  .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--white); flex-direction: column; align-items: stretch; gap: 0; padding: 16px 0; border-bottom: 1px solid var(--gray-line); }
+  .nav-links.open { display: flex; }
+  .nav-links li { padding: 0; }
+  .nav-links a, .nav-trigger { padding: 14px 32px; width: 100%; justify-content: flex-start; }
+  .nav-dropdown { position: static; padding-top: 0; margin: 0 0 0 16px; display: flex; background: transparent; }
+  .nav-dropdown-inner { box-shadow: none; border: none; padding: 0; background: transparent; }
+  .nav-links li:hover .nav-dropdown { display: flex; }
+  .nav-dropdown a { padding: 10px 32px; font-size: 0.875rem; color: var(--dark-gray); }
+  .nav-links > li > a, .nav-links .nav-trigger { transition: background 0.15s ease, color 0.15s ease; }
+  .nav-links > li > a:hover, .nav-links .nav-trigger:hover { background: #fff4fb; color: #c02e80; }
+}
+
+/* Article-specific styles */
+.breadcrumb { padding: 24px 0 0; font-size: 0.875rem; color: var(--gray); }
+.breadcrumb a { color: var(--gray); font-weight: 500; padding: 4px 8px; margin: 0 -2px; border-radius: 6px; transition: background 0.15s ease, color 0.15s ease; }
+.breadcrumb a:hover { color: #c02e80; background: #fff4fb; opacity: 1; }
+.breadcrumb-sep { margin: 0 8px; color: var(--gray-line); }
+.breadcrumb-current { color: var(--dark-gray); }
+
+.article-header { padding: 32px 0 40px; border-bottom: 1px solid var(--gray-line); }
+.article-meta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 20px; font-size: 0.8125rem; color: var(--gray); }
+.post-category { display: inline-block; font-family: var(--sans); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--magenta); background: var(--magenta-soft); padding: 4px 10px; border-radius: 999px; }
+.post-date { font-weight: 500; }
+.meta-divider { color: var(--gray-line); }
+.article-header h1 { font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.1; letter-spacing: -0.02em; color: var(--black); margin-bottom: 20px; }
+.article-deck { font-size: clamp(1.0625rem, 1.4vw, 1.1875rem); line-height: 1.55; color: var(--dark-gray); max-width: 60ch; }
+
+.toc { background: var(--magenta-soft); border-radius: 12px; padding: 24px 28px; margin: 40px 0; }
+.toc-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--magenta); margin-bottom: 12px; }
+.toc ol { list-style: none; counter-reset: toc; padding: 0; }
+.toc ol li { counter-increment: toc; padding: 6px 0; border-bottom: 1px solid rgba(128, 29, 92, 0.1); }
+.toc ol li:last-child { border-bottom: none; }
+.toc ol li::before { content: counter(toc, decimal-leading-zero); font-family: var(--serif); color: var(--magenta); font-size: 0.875rem; margin-right: 12px; font-weight: 500; }
+.toc a {
+  display: inline-block;
+  color: var(--dark-gray);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 10px;
+  margin: 0 -10px;
+  border-radius: 6px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.toc a:hover {
+  background: #801d5c;
+  color: var(--white);
+  opacity: 1;
+}
+
+.article-body { padding: 8px 0 40px; font-size: 1.0625rem; line-height: 1.75; color: var(--dark-gray); }
+.article-body p { margin-bottom: 1.4em; color: var(--dark-gray); }
+.article-body h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); line-height: 1.2; margin-top: 2.4em; margin-bottom: 0.7em; color: var(--black); scroll-margin-top: 100px; }
+.article-body h3 { font-size: clamp(1.1875rem, 2vw, 1.4375rem); line-height: 1.25; margin-top: 2em; margin-bottom: 0.5em; color: var(--black); }
+.article-body strong { color: var(--black); font-weight: 600; }
+.article-body a {
+  color: #c02e80;
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.article-body a:hover {
+  background: none;
+  color: #cd81a9;
+  font-weight: 700;
+  opacity: 1;
+}
+.article-body hr { border: none; border-top: 1px solid var(--gray-line); margin: 56px 0 40px; }
+
+.article-body img,
+.article-header img,
+.article-deck + img { max-width: 100%; height: auto; display: block; margin: 24px auto; border-radius: 8px; }
+.article-body figure { margin: 24px 0; }
+.article-body figure img { margin: 0 auto; }
+.article-body figcaption { font-size: 0.9375rem; color: var(--gray); text-align: center; margin-top: 12px; font-style: italic; }
+
+.article-body table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; margin: 24px 0 32px; }
+.article-body th { background: var(--magenta); color: var(--white) !important; text-align: left; padding: 14px 16px; font-weight: 600; border-top: 2px solid var(--magenta); border-bottom: 2px solid var(--magenta); }
+.article-body td { padding: 14px 16px; color: var(--dark-gray); border-bottom: 1px solid var(--gray-line); vertical-align: top; }
+.article-body tbody tr:nth-child(even) { background: var(--magenta-soft); }
+
+.article-body details { border-bottom: 1px solid var(--gray-line); padding: 20px 0; }
+.article-body details summary { cursor: pointer; font-weight: 500; color: var(--black); font-size: 1.0625rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: var(--sans); }
+.article-body details summary::-webkit-details-marker { display: none; }
+.article-body details summary span:last-child { color: var(--magenta); font-weight: 300; font-size: 1.4em; flex-shrink: 0; transition: transform 0.2s ease; }
+.article-body details[open] summary span:last-child { transform: rotate(45deg); }
+.article-body details p { margin-top: 12px; color: var(--dark-gray); font-size: 1rem; }
+
+.faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; border-top: 1px solid var(--gray-line); }
+@media (max-width: 768px) { .faq-grid { grid-template-columns: 1fr; gap: 0; } }
+
+.cta-block { background: var(--magenta-soft); border-radius: 16px; padding: 40px 32px; margin: 48px 0; text-align: center; }
+.cta-block h3 { font-size: 1.5rem; margin-bottom: 12px; color: var(--black); }
+.cta-block p { max-width: 50ch; margin: 0 auto 24px; color: var(--dark-gray); }
+.cta-button,
+.cta-button:link,
+.cta-button:visited,
+.cta-button:active {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  font-weight: 500 !important;
+  padding: 14px 24px !important;
+  margin: 0 !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--magenta) !important;
+  background: var(--magenta) !important;
+  color: var(--white) !important;
+  cursor: pointer;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+.cta-button:hover {
+  background: #6a1850 !important;
+  border-color: #6a1850 !important;
+  color: var(--white) !important;
+  opacity: 1;
+}
+
+.article-footer { padding: 40px 0 64px; border-top: 1px solid var(--gray-line); }
+.post-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.post-nav-item {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--magenta);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: opacity 0.2s ease;
+}
+.post-nav-item:hover { opacity: 0.7; }
+.post-nav-item.is-prev::before { content: '←'; }
+.post-nav-item.is-next::after { content: '→'; }
+.post-nav-item.is-center { color: var(--magenta); }
+.post-nav-item.is-center::before { content: '←'; }
+
+.post-nav-item.is-disabled {
+  color: var(--gray);
+  cursor: default;
+  pointer-events: none;
+  font-style: italic;
+}
+.post-nav-item.is-disabled:hover { opacity: 1; }
+
+@media (max-width: 640px) {
+  .post-nav { flex-direction: column; align-items: stretch; gap: 12px; text-align: center; }
+  .post-nav-item { justify-content: center; }
+}
+
+footer.site-footer {
+  padding: 56px 0 32px;
+  border-top: 1px solid var(--gray-line);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 64px;
+  margin-bottom: 64px;
+  max-width: var(--container);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 32px;
+}
+@media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr; gap: 40px; } }
+.footer-brand img { height: 48px; width: auto; display: block; margin-bottom: 12px; }
+.footer-brand .footer-byline { font-style: italic; font-size: 0.875rem; color: var(--gray); margin-bottom: 8px; }
+.footer-brand p { font-size: 0.875rem; color: var(--dark-gray); line-height: 1.55; max-width: 38ch; }
+.footer-col h5 { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gray); font-weight: 500; margin-bottom: 16px; font-family: var(--sans); }
+.footer-col ul { list-style: none; }
+.footer-col li { margin-bottom: 10px; }
+.footer-col a { display: inline-block; color: var(--black); font-size: 0.9375rem; cursor: pointer; padding: 4px 8px; margin: -4px -8px; border-radius: 6px; transition: background 0.15s ease, color 0.15s ease; text-decoration: none; }
+.footer-col a:hover { color: #c02e80; opacity: 1; background: #FFF4FB; text-decoration: none; }
+.footer-bottom {
+  padding-top: 32px;
+  border-top: 1px solid var(--gray-line);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--gray);
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+@media (max-width: 768px) { .footer-bottom { flex-direction: column; } }
+@media (max-width: 640px) {
+  .footer-grid, .footer-bottom { padding-left: 24px; padding-right: 24px; }
+}
+</style>
+<!-- Google Consent Mode v2 (denied by default) + Google Analytics 4 -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied',
+        'wait_for_update': 500
+      });
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-S03SD488VC"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-S03SD488VC');
+    </script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wx6al1z57h");
+</script>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand" onclick="window.location.href='/'">
+      <img src="/images/studio-niza-logo-wide.png" alt="Studio Niza" />
+    </div>
+    <button class="nav-toggle" onclick="toggleNav()"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li>
+        <button class="nav-trigger">Services</button>
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-inner">
+          <a href="/services/shopify-seo/">SEO &amp; GEO</a>
+          <a href="/services/blog-content/">Content Writing</a>
+          <a href="/services/ai-chatbots/">AI Chatbots</a>
+          <a href="/services/reviews-management/">Reviews Management</a>
+          <a href="/services/etsy-to-shopify/">Etsy to Shopify Move</a>
+          <a href="/#bundles">See all services</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/journal/" class="active">Journal</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/contact/" class="nav-cta">Email me</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span class="breadcrumb-sep">/</span>
+    <a href="/journal/">Journal</a>
+    <span class="breadcrumb-sep">/</span>
+    <span class="breadcrumb-current">Import Etsy Products to Shopify</span>
+  </nav>
+</div>
+
+<article>
+  <header class="article-header">
+    <div class="container-narrow">
+      <div class="article-meta">
+        <span class="post-category">SEO</span>
+        <span class="post-date">December 7, 2026</span>
+        <span class="meta-divider">·</span>
+        <span>10 min read</span>
+        <span class="meta-divider">·</span>
+        <span>By <a href="/about/" style="color: inherit; text-decoration: underline;">Niza Ravelo</a></span>
+      </div>
+      <h1>How to Import Etsy Products to Shopify: The Store Migration App, the CSV Route, and the Cleanup Nobody Mentions</h1>
+      <div style="text-align: center;"><img src="/journal/import-etsy-products-to-shopify/import-etsy-products-to-shopify-hero.webp" alt="Seller with a side braid in a plaid shirt checking a spreadsheet on a laptop beside kraft boxes" style="margin-bottom: 16px; float: none;"></div>
+      <p class="article-deck">Getting your Etsy listings into Shopify takes an afternoon. Getting them right takes a little longer. As of December 7, 2026, nine days before Etsy's new terms take effect, here is how to import Etsy products to Shopify with the free Store Migration app or a CSV, and the checks that stop a half-broken catalog from going live.</p>
+    </div>
+  </header>
+
+  <div class="container-narrow">
+
+    <nav class="toc" aria-label="Table of contents">
+      <div class="toc-label">In this post</div>
+      <ol>
+        <li><a href="#three-routes">Three ways to import Etsy products to Shopify</a></li>
+        <li><a href="#before-you-export">Before you export: get every listing into the file</a></li>
+        <li><a href="#store-migration-app">Route 1: Shopify's Store Migration app, step by step</a></li>
+        <li><a href="#csv-route">Route 2: the CSV route, and how to handle Etsy variations</a></li>
+        <li><a href="#after-import">After the import: the checks before you publish</a></li>
+        <li><a href="#what-does-not-import">What does not come across from Etsy</a></li>
+        <li><a href="#which-route">Which route fits your shop?</a></li>
+        <li><a href="#wrapping-up">Wrapping up</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <div class="article-body">
+
+
+      <p>If you are moving from Etsy, the question you will hit first is how to import Etsy products to Shopify without retyping every listing. The good news: Shopify has a free app that reads Etsy's own export file. The less good news: the import is the easy part. Variations, stock counts, photos, and digital files are where most moves go quietly wrong, and they go wrong after the import says "complete."</p>
+      <p>This is timely for a lot of sellers. Etsy's updated Terms of Use take effect on December 16, 2026, and many shops are deciding whether to <a href="/journal/close-etsy-or-keep-both/">close the shop or keep both</a>. Either way, your listings are the core of the new store, and Etsy's export only includes what is live today.</p>
+      <p>Here is the whole job: export the listings CSV from Etsy, choose a route (Shopify's Store Migration app, a reformatted CSV, or a sync app), import, and then run a short set of checks before anything is published. This guide is written for makers and small Etsy shops launching their first Shopify store, with under a few hundred listings. I sell on Etsy myself, so the menu paths below are the ones you will actually see, checked on December 7, 2026.</p>
+      <p>One thing first. Importing does not touch your Etsy shop. Nothing is closed, hidden, or changed on Etsy when you download the file, so you can import now and make the bigger decision later.</p>
+
+      <h2 id="three-routes">Three ways to import Etsy products to Shopify</h2>
+      <p>Shopify's own <a href="https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-etsy" target="_blank" rel="noopener noreferrer">Etsy migration guide</a> lists five methods, from copy and paste to hiring a partner. For a small shop, three are worth comparing.</p>
+      <div style="overflow-x: auto; -webkit-overflow-scrolling: touch;">
+      <table>
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Cost</th>
+            <th>Best for</th>
+            <th>Watch out for</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Store Migration app (by Shopify)</td>
+            <td>Free</td>
+            <td>Most shops, including ones with simple variations</td>
+            <td>Listings with 101 or more variation combinations import without variants</td>
+          </tr>
+          <tr>
+            <td>Shopify product CSV import</td>
+            <td>Free</td>
+            <td>Shops that want control over handles, options, and SKUs</td>
+            <td>Each variant needs its own row, which means editing the Etsy file first</td>
+          </tr>
+          <tr>
+            <td>Third-party sync or import app</td>
+            <td>Usually a monthly fee</td>
+            <td>Shops keeping Etsy open and selling the same stock in both places</td>
+            <td>A subscription you keep paying while both shops run</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <p>If you are not sure, start with the Store Migration app. It is free, it does not need you to touch the spreadsheet, and its report tells you exactly which listings need the CSV route or a manual fix.</p>
+      <p>If you plan to keep both shops, note one change: Shopify's guide says new Etsy connections can no longer be made with the Marketplace Connect app. Shopify points to third-party apps such as Shuttle and ShopList for syncing listings, orders, and inventory instead.</p>
+
+      <h2 id="before-you-export">Before you export: get every listing into the file</h2>
+      <p>The Etsy listings CSV is the starting point for every route. Etsy's <a href="https://help.etsy.com/hc/en-us/articles/360000343508-How-to-Download-Your-Listing-Information" target="_blank" rel="noopener noreferrer">help article on downloading listing information</a> gives the path: Shop Manager, Settings, Options, Download Data, then Download CSV. The file includes the title, description, price, currency code, quantity, tags, materials, image URLs, and SKUs.</p>
+      <p>Three things to sort out before you click download:</p>
+      <ul>
+        <li><strong>Only active listings are included.</strong> Sold-out, expired, and inactive listings are left out. If you want them, Shopify's guide notes you can renew them first, but each renewal costs an Etsy listing fee and sets every variation's quantity to 1, so you would fix stock on Shopify afterwards.</li>
+        <li><strong>Photos are links, not files.</strong> The CSV points to images hosted on Etsy. Download your photos at full size and keep them, because those links will not help you if the shop closes before you have checked every product.</li>
+        <li><strong>Digital files are not in the export.</strong> If you sell printables, patterns, or SVGs, gather the original files from your computer now.</li>
+      </ul>
+      <p>The <a href="/journal/export-etsy-shop-data-before-closing/">full Etsy export checklist</a> covers orders, reviews, and photos in the same sitting. Do it once, properly, and keep the folder.</p>
+
+      <h2 id="store-migration-app">Route 1: Shopify's Store Migration app, step by step</h2>
+      <p>The <a href="https://apps.shopify.com/store-migration" target="_blank" rel="noopener noreferrer">Store Migration app</a> is free and built by Shopify. You upload the Etsy listings CSV exactly as Etsy gave it to you, and the app maps the Etsy fields to Shopify's product fields. Use it on a computer, not a phone.</p>
+      <ol>
+        <li>Install the Store Migration app from the Shopify App Store. If you chose Etsy as your current platform when you signed up, it also appears in the setup guide on your admin Home page.</li>
+        <li>Upload the listings CSV without opening it in a spreadsheet first. Opening and saving it can change the formatting.</li>
+        <li>Click Import products and wait for the import to finish.</li>
+        <li>Read the import report. It lists how many items came across and which ones had problems. Copy that list somewhere; it is your fix list.</li>
+      </ol>
+      <h3>What the app does on its own</h3>
+      <p>Imported products arrive as drafts, so nothing goes live by accident. Their stock quantities are added to your store's default location. And any listing with 101 or more variation combinations comes across without variants, which you add afterwards by hand or with the CSV route below.</p>
+      <h3>What sellers run into</h3>
+      <p>The app's App Store rating is mixed (3.1 out of 5 on the listing as of December 7, 2026). The recurring complaints in its reviews and in Shopify Community threads are the same few: variant prices that came across wrong, stock counts that did not, and photos missing on some products. None of that is a reason to skip the app. It is a reason to check every product before you publish, which the cleanup section below covers.</p>
+
+      <h2 id="csv-route">Route 2: the CSV route, and how to handle Etsy variations</h2>
+      <p>The CSV route gives you more control, and for shops with variations it is mostly about one difference. In the Etsy file, each listing is one row and all of a variation's values sit in one cell, such as S, M, L. A Shopify product CSV needs one row per variant, and the rows for the same product share a URL handle.</p>
+      <div style="text-align: center;"><img src="/journal/import-etsy-products-to-shopify/import-etsy-products-to-shopify-row-to-variants.webp" alt="One spreadsheet row splitting into three variant rows, then a product card with three swatches" style="margin-bottom: 16px; float: none;"></div>
+      <h3>Editing the file</h3>
+      <p>Open the CSV in Google Sheets, which Shopify recommends for this, and do the following for each listing with variations:</p>
+      <ol>
+        <li>Add a URL handle column and give each listing a unique handle: letters, numbers, and dashes, no spaces. Choose it carefully, because it becomes the product's web address.</li>
+        <li>Add Option1 name and Option1 value columns (and Option2 or Option3 if the listing has a second or third variation). A product can have up to three options.</li>
+        <li>Copy the variation name into Option1 name and the first value into Option1 value.</li>
+        <li>Under the listing's row, add one row per extra variant, with the same handle, the option value, and that variant's price and quantity. Leave the title, description, and tags empty in those rows.</li>
+        <li>If you use SKUs, keep only that row's SKU in each row. The Etsy file lists them all in one cell, separated by commas.</li>
+        <li>Delete the original VARIATION columns.</li>
+      </ol>
+      <p>A print sold in three sizes becomes three rows sharing one handle, one row per size, each with its own price. If a variant has its own photo, add a Variant image URL column and put the link in that variant's row.</p>
+      <h3>Importing the file</h3>
+      <p>In your Shopify admin, go to Products, click Import, add the file, and click Upload and preview, then Import products. Shopify's <a href="https://help.shopify.com/en/manual/products/import-export/import-products" target="_blank" rel="noopener noreferrer">CSV import instructions</a> include a few warnings worth knowing before you start:</p>
+      <ul>
+        <li>An import cannot be cancelled once it begins, and there is no history of past imports.</li>
+        <li>The file has to be 15 MB or smaller. Split it into smaller files if the upload fails.</li>
+        <li>Sorting the file in Excel or Numbers can detach products from their image links, and the images are lost. Do not sort rows before importing.</li>
+        <li>If you import a second time, Overwrite products with matching handles replaces existing values, and a blank cell overwrites the value with nothing.</li>
+      </ul>
+      <p>Test with a file of three or four products first. It takes five minutes and shows you whether your variants, prices, and photos land the way you expect before you import the whole shop.</p>
+
+      <h2 id="after-import">After the import: the checks before you publish</h2>
+      <p>This is the part most guides skip, and it is where a new store's first impression is decided. Open each imported product, still in draft, and work through this list.</p>
+      <ul>
+        <li><strong>Variant prices.</strong> Check every variant, not just the first. Wrong variant prices are the most common import complaint, and a buyer will find them before you do.</li>
+        <li><strong>Stock and location.</strong> Confirm quantities against your real stock. The Store Migration app puts stock in your default location, and renewed listings arrive with a quantity of 1 per variation.</li>
+        <li><strong>Physical or digital.</strong> Physical products need a weight for shipping rates. Digital products need the file attached through a digital downloads app, and shipping turned off.</li>
+        <li><strong>Photos.</strong> Every product should show all its photos in the right order. Re-upload from your saved originals where images are missing, and add alt text while you are there. The <a href="/journal/shopify-product-image-seo/">product image SEO guide</a> covers file names and alt text.</li>
+        <li><strong>Titles.</strong> Etsy titles are built for Etsy search and run up to 140 characters of stacked keywords. Rewrite them for buyers and Google; the post on <a href="/journal/etsy-titles-to-shopify-seo-titles/">rewriting Etsy titles for Shopify</a> has examples.</li>
+        <li><strong>Descriptions and SEO fields.</strong> Remove anything that only makes sense on Etsy, like references to Etsy messages or Etsy's personalization box, and write the search engine title and meta description for each product.</li>
+        <li><strong>Collections and menu.</strong> Your Etsy sections do not come across. Build collections so buyers can browse; the guide to <a href="/journal/small-shopify-site-structure/">site structure for a small Shopify store</a> shows how many to start with.</li>
+      </ul>
+      <p>Only then set the products to active and choose which sales channels they appear on. Publishing a few at a time is fine. A smaller catalog that is correct beats a full one with wrong prices.</p>
+
+      <h2 id="what-does-not-import">What does not come across from Etsy</h2>
+      <p>Neither route moves everything. Plan for these separately:</p>
+      <ul>
+        <li><strong>Reviews.</strong> Etsy reviews do not transfer to Shopify on their own. Review apps can import them, labeled with their source; the <a href="/journal/judge-me-import-etsy-reviews/">Judge.me guide for ex-Etsy sellers</a> walks through it.</li>
+        <li><strong>Orders and customers.</strong> Shopify's guide points to third-party apps for importing order history and customers. Many small shops keep the Etsy order CSVs for their records and start fresh.</li>
+        <li><strong>Shop sections, About page, and policies.</strong> These have no export. Copy the text by hand and rewrite it for your own store.</li>
+        <li><strong>Listing videos and digital files.</strong> Upload these again from your originals.</li>
+        <li><strong>Your Etsy listing links.</strong> Old Etsy links keep pointing to Etsy. Your Shopify products get new web addresses, which is why choosing good handles matters.</li>
+      </ul>
+
+      <h2 id="which-route">Which route fits your shop?</h2>
+      <p>A simple way to decide:</p>
+      <ul>
+        <li><strong>Under about 50 listings, few variations:</strong> the Store Migration app, then the checks. Most of your time goes into rewriting titles and descriptions, not the import.</li>
+        <li><strong>Many listings with sizes, colors, or personalization options:</strong> run the app first, then use the CSV route for any listing the report flags, or for products where you want clean handles and SKUs from day one.</li>
+        <li><strong>Keeping Etsy open with shared stock:</strong> a sync app is worth its monthly fee, because selling the same item twice is worse than paying for the sync.</li>
+        <li><strong>Over a few hundred listings:</strong> import in batches by category, so each batch is small enough to check in one sitting.</li>
+      </ul>
+      <p>Whichever route you choose, keep the original Etsy CSV untouched in your export folder. If something goes wrong, you can always start again from it.</p>
+
+      <h2 id="wrapping-up">Wrapping up</h2>
+      <p>Importing Etsy products to Shopify is a one-afternoon job with the free Store Migration app, or a one-day job with the CSV route if you have variations to rebuild. The import is never the hard part. The hard part is the check afterwards: variant prices, stock, photos, digital files, and titles written for Google instead of Etsy search.</p>
+      <p>Do it in this order: export the listings CSV while the listings are active, import into drafts, check every product, and publish in batches. If you are planning to close the Etsy shop, do the export before December 16, while everything you want is still live. The <a href="/journal/etsy-to-shopify-migration-guide/">Etsy to Shopify migration guide</a> shows where the import fits in the rest of the move, and the post on <a href="/journal/etsy-ai-terms-december-16/">Etsy's December 16 terms</a> covers what is changing.</p>
+      <p>Start with three products as a test. If those come across clean, the rest will too, and you will know exactly what to check on each one.</p>
+
+
+      <div class="cta-block">
+        <h3>Want the move done for you?</h3>
+        <p>The Studio Niza Etsy to Shopify Move imports your listings, rebuilds the variants, checks every price and photo, and sets up the store around them. Move Essentials covers up to 50 listings for $649, and the Post-Move Check reviews a store you moved yourself for $179.</p>
+        <a href="/services/etsy-to-shopify/" class="cta-button">See the move packages <span>→</span></a>
+      </div>
+
+      <p>Or email <a href="mailto:contact@studioniza.com">contact@studioniza.com</a> if you have a specific question about your store. I read every one.</p>
+
+      <hr>
+
+      <div>
+
+        <h2 id="faq">Frequently asked questions</h2>
+
+        <p style="font-style: italic; color: var(--gray); margin-bottom: 24px;">If you&#39;re still unsure after reading these, just send the question.</p>
+
+        <div class="faq-grid">
+
+          <details>
+            <summary>
+              <span>Is the Shopify Store Migration app free?</span>
+              <span>+</span>
+            </summary>
+            <div>
+              <div>
+                <p>Yes. Shopify's Store Migration app is free and made by Shopify, as of December 7, 2026. It accepts the listings CSV you download from Etsy without edits, imports the products as drafts, and gives you a report of anything it could not bring across.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>
+              <span>How long does it take to import Etsy products to Shopify?</span>
+              <span>+</span>
+            </summary>
+            <div>
+              <div>
+                <p>The import itself usually takes minutes for a small shop. The work is before and after it: reformatting variations if you use the CSV route, then checking prices, stock, photos, and descriptions. For a shop with 30 to 60 listings, plan a full day for the import and the checks together.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>
+              <span>Will importing my products to Shopify change my Etsy shop?</span>
+              <span>+</span>
+            </summary>
+            <div>
+              <div>
+                <p>No. Downloading the listings CSV and importing it into Shopify does not change, close, or hide anything on Etsy. Your Etsy listings stay live until you deactivate them or close the shop yourself, so you can import first and decide about Etsy later.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>
+              <span>Can I import sold-out or expired Etsy listings?</span>
+              <span>+</span>
+            </summary>
+            <div>
+              <div>
+                <p>Not directly. Etsy's listings CSV only includes listings that are currently for sale. You can renew the listings you want before exporting, which costs a listing fee each and resets variation quantities to 1, or add those products to Shopify by hand.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>
+              <span>Do my digital download files come across when I import from Etsy?</span>
+              <span>+</span>
+            </summary>
+            <div>
+              <div>
+                <p>No. The listings CSV carries the text, prices, tags, and image links, but not the files buyers download. Upload your original files to a digital downloads app on Shopify and attach them to each imported product before you publish.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>
+              <span>Should I import everything or start with my best sellers?</span>
+              <span>+</span>
+            </summary>
+            <div>
+              <div>
+                <p>Start with the listings that sold in the last 12 months. A migration is a good moment to leave out old, low-selling listings, and a smaller catalog is faster to check properly. You can always import more later with a second CSV.</p>
+              </div>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="article-footer">
+    <div class="container-narrow">
+
+      <nav class="post-nav" aria-label="Journal post navigation" data-post-nav data-current-slug="import-etsy-products-to-shopify">
+        <span class="post-nav-item is-disabled is-prev" data-prev aria-disabled="true">Previous</span>
+        <a class="post-nav-item is-center" href="/journal/">Back to Journal</a>
+        <span class="post-nav-item is-disabled is-next" data-next aria-disabled="true">Next</span>
+      </nav>
+
+    </div>
+  </footer>
+
+</article>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="/images/studio-niza-logo-wide.png" alt="Studio Niza" />
+      <p class="footer-byline">By Niza Ravelo</p>
+      <p>A Shopify growth studio for SEO, content, AI chatbots, and reviews. Based in the Philippines. Working worldwide.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Pages</h5>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/services/shopify-seo/">SEO &amp; GEO</a></li>
+        <li><a href="/services/blog-content/">Content Writing</a></li>
+        <li><a href="/services/ai-chatbots/">AI Chatbots</a></li>
+        <li><a href="/services/reviews-management/">Reviews Management</a></li>
+        <li><a href="/services/etsy-to-shopify/">Etsy to Shopify Move</a></li>
+        <li><a href="/#bundles">Bundles</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/journal/">Journal</a></li>
+        <li><a href="/about/">About</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="mailto:contact@studioniza.com">contact@studioniza.com</a></li>
+        <li><a href="/contact/">Send me a project brief</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Studio Niza. Made carefully in the Philippines.</span>
+    <span><a href="/privacy-policy/">Privacy Policy</a> &nbsp;·&nbsp; <button type="button" class="sn-cookie-settings-link">Cookie settings</button></span>
+  </div>
+</footer>
+<script>
+function toggleNav() {
+  document.getElementById('nav-links').classList.toggle('open');
+}
+
+(function () {
+  var nav = document.querySelector('[data-post-nav]');
+  if (!nav) return;
+
+  var currentSlug = nav.getAttribute('data-current-slug');
+  if (!currentSlug) return;
+
+  fetch('/journal/posts.json', { cache: 'no-cache' })
+    .then(function (res) { return res.ok ? res.json() : null; })
+    .then(function (posts) {
+      if (!Array.isArray(posts)) return;
+
+      var index = posts.findIndex(function (p) { return p.slug === currentSlug; });
+      if (index === -1) return;
+
+      var prev = posts[index - 1];
+      var next = posts[index + 1];
+
+      if (prev) {
+        var prevEl = nav.querySelector('[data-prev]');
+        var prevLink = document.createElement('a');
+        prevLink.className = 'post-nav-item is-prev';
+        prevLink.href = prev.url;
+        prevLink.setAttribute('rel', 'prev');
+        prevLink.setAttribute('title', prev.title);
+        prevLink.textContent = 'Previous';
+        prevEl.replaceWith(prevLink);
+      }
+
+      if (next) {
+        var nextEl = nav.querySelector('[data-next]');
+        var nextLink = document.createElement('a');
+        nextLink.className = 'post-nav-item is-next';
+        nextLink.href = next.url;
+        nextLink.setAttribute('rel', 'next');
+        nextLink.setAttribute('title', next.title);
+        nextLink.textContent = 'Next';
+        nextEl.replaceWith(nextLink);
+      }
+    })
+    .catch(function () { /* leave placeholders in place */ });
+})();
+</script>
+<!-- ============================================================
+     COOKIE CONSENT BANNER (Studio Niza)
+     Place this block directly before </body> on every page.
+     Wires Google Consent Mode v2 + Microsoft Clarity consent.
+     ============================================================ -->
+<style>
+  /* Cookie banner & modal */
+  .sn-cookie-banner, .sn-cookie-modal-overlay { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .sn-cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 360px;
+    max-width: calc(100vw - 40px);
+    background: #FFF4FB;
+    border: 1px solid #E8E8E8;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    padding: 24px;
+    z-index: 9999;
+    display: none;
+    animation: sn-cookie-fadein 0.3s ease;
+  }
+  @keyframes sn-cookie-fadein {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .sn-cookie-banner.visible { display: block; }
+  .sn-cookie-title {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: #000;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.01em;
+  }
+  .sn-cookie-body {
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: #444444;
+    margin: 0 0 16px 0;
+  }
+  .sn-cookie-body a {
+    color: #801D5C;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .sn-cookie-body a:hover { opacity: 0.75; }
+  .sn-cookie-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .sn-cookie-btn {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid #E8E8E8;
+    background: #FFFFFF;
+    color: #000;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+    width: 100%;
+  }
+  .sn-cookie-btn:hover {
+    background: #FFFFFF;
+    border-color: #CD81A9;
+  }
+  .sn-cookie-btn-manage {
+    background: transparent;
+    border-color: transparent;
+    color: #444444;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    padding: 6px 16px;
+  }
+  .sn-cookie-btn-manage:hover {
+    background: transparent;
+    border-color: transparent;
+    color: #801D5C;
+  }
+  /* Preferences modal */
+  .sn-cookie-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 10000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .sn-cookie-modal-overlay.visible { display: flex; }
+  .sn-cookie-modal {
+    background: #FFFFFF;
+    border-radius: 12px;
+    max-width: 480px;
+    width: 100%;
+    padding: 32px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.15);
+  }
+  .sn-cookie-modal-title {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #000;
+    margin: 0 0 12px 0;
+    letter-spacing: -0.01em;
+  }
+  .sn-cookie-modal-intro {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: #444444;
+    margin: 0 0 24px 0;
+  }
+  .sn-cookie-modal-intro a {
+    color: #801D5C;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .sn-cookie-category {
+    border-top: 1px solid #E8E8E8;
+    padding: 20px 0;
+  }
+  .sn-cookie-category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+  .sn-cookie-category-title {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #000;
+    margin: 0;
+  }
+  .sn-cookie-category-desc {
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: #444444;
+    margin: 0;
+  }
+  .sn-cookie-required-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #ABABAB;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  /* Toggle switch */
+  .sn-cookie-toggle {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .sn-cookie-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  .sn-cookie-toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #ABABAB;
+    border-radius: 24px;
+    transition: background 0.2s ease;
+  }
+  .sn-cookie-toggle-slider::before {
+    content: '';
+    position: absolute;
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    top: 3px;
+    background: #FFFFFF;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+  }
+  .sn-cookie-toggle input:checked + .sn-cookie-toggle-slider {
+    background: #801D5C;
+  }
+  .sn-cookie-toggle input:checked + .sn-cookie-toggle-slider::before {
+    transform: translateX(20px);
+  }
+  .sn-cookie-modal-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+  .sn-cookie-modal-actions .sn-cookie-btn { width: auto; flex: 1; min-width: 120px; }
+  /* Mobile adjustments */
+  @media (max-width: 480px) {
+    .sn-cookie-banner {
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      width: auto;
+      padding: 20px;
+    }
+    .sn-cookie-modal { padding: 24px; }
+    .sn-cookie-modal-actions .sn-cookie-btn { width: 100%; flex: 1 1 100%; }
+  }
+  /* Footer cookie settings link */
+  .sn-cookie-settings-link {
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .sn-cookie-settings-link:hover { color: #801D5C; }
+</style>
+<!-- Banner -->
+<div class="sn-cookie-banner" id="sn-cookie-banner" role="dialog" aria-labelledby="sn-cookie-title" aria-describedby="sn-cookie-body">
+  <h3 class="sn-cookie-title" id="sn-cookie-title">A note on cookies</h3>
+  <p class="sn-cookie-body" id="sn-cookie-body">
+    Studio Niza uses cookies for analytics, so I can understand which pages help Shopify owners. Nothing is shared with advertisers. Read the <a href="/privacy-policy/">privacy policy</a> for details.
+  </p>
+  <div class="sn-cookie-buttons">
+    <button type="button" class="sn-cookie-btn" id="sn-cookie-accept">Accept all</button>
+    <button type="button" class="sn-cookie-btn" id="sn-cookie-reject">Reject all</button>
+    <button type="button" class="sn-cookie-btn sn-cookie-btn-manage" id="sn-cookie-manage">Manage preferences</button>
+  </div>
+</div>
+<!-- Preferences modal -->
+<div class="sn-cookie-modal-overlay" id="sn-cookie-modal-overlay" role="dialog" aria-labelledby="sn-cookie-modal-title" aria-modal="true">
+  <div class="sn-cookie-modal">
+    <h2 class="sn-cookie-modal-title" id="sn-cookie-modal-title">Cookie preferences</h2>
+    <p class="sn-cookie-modal-intro">
+      Choose which cookies you allow. You can change these settings any time from the link in the footer. See the <a href="/privacy-policy/">privacy policy</a> for what each category covers.
+    </p>
+    <div class="sn-cookie-category">
+      <div class="sn-cookie-category-header">
+        <h3 class="sn-cookie-category-title">Strictly necessary</h3>
+        <span class="sn-cookie-required-label">Always on</span>
+      </div>
+      <p class="sn-cookie-category-desc">Required for the site to function. These keep your preferences saved and the site running. They cannot be turned off.</p>
+    </div>
+    <div class="sn-cookie-category">
+      <div class="sn-cookie-category-header">
+        <h3 class="sn-cookie-category-title">Analytics</h3>
+        <label class="sn-cookie-toggle">
+          <input type="checkbox" id="sn-cookie-toggle-analytics">
+          <span class="sn-cookie-toggle-slider"></span>
+        </label>
+      </div>
+      <p class="sn-cookie-category-desc">Google Analytics 4 and Microsoft Clarity. Helps Studio Niza understand which pages and articles are useful so I can improve the site. No advertising, no profile-building.</p>
+    </div>
+    <div class="sn-cookie-modal-actions">
+      <button type="button" class="sn-cookie-btn" id="sn-cookie-modal-reject">Reject all</button>
+      <button type="button" class="sn-cookie-btn" id="sn-cookie-modal-save">Save preferences</button>
+      <button type="button" class="sn-cookie-btn" id="sn-cookie-modal-accept">Accept all</button>
+    </div>
+  </div>
+</div>
+<script>
+(function() {
+  'use strict';
+  var COOKIE_NAME = 'studioniza_consent';
+  var COOKIE_DAYS = 365;
+  var CLARITY_PROJECT_ID = 'wx6al1z57h';
+  function setCookie(name, value, days) {
+    var d = new Date();
+    d.setTime(d.getTime() + (days * 24 * 60 * 60 * 1000));
+    document.cookie = name + '=' + encodeURIComponent(value) + ';expires=' + d.toUTCString() + ';path=/;SameSite=Lax';
+  }
+  function getCookie(name) {
+    var match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+    return match ? decodeURIComponent(match[2]) : null;
+  }
+  function applyConsent(analyticsGranted) {
+    var state = analyticsGranted ? 'granted' : 'denied';
+    // Google Consent Mode v2 update
+    if (typeof gtag === 'function') {
+      gtag('consent', 'update', {
+        'analytics_storage': state,
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied'
+      });
+    }
+    // Microsoft Clarity consent API
+    if (typeof clarity === 'function') {
+      if (analyticsGranted) {
+        clarity('consent');
+      } else {
+        clarity('consent', false);
+      }
+    }
+  }
+  function saveConsent(analyticsGranted) {
+    var data = {
+      analytics: analyticsGranted ? 'granted' : 'denied',
+      timestamp: new Date().toISOString(),
+      version: 1
+    };
+    setCookie(COOKIE_NAME, JSON.stringify(data), COOKIE_DAYS);
+    applyConsent(analyticsGranted);
+    hideBanner();
+    hideModal();
+  }
+  function readConsent() {
+    var raw = getCookie(COOKIE_NAME);
+    if (!raw) return null;
+    try { return JSON.parse(raw); } catch (e) { return null; }
+  }
+  function showBanner() {
+    var banner = document.getElementById('sn-cookie-banner');
+    if (banner) banner.classList.add('visible');
+  }
+  function hideBanner() {
+    var banner = document.getElementById('sn-cookie-banner');
+    if (banner) banner.classList.remove('visible');
+  }
+  function showModal() {
+    var modal = document.getElementById('sn-cookie-modal-overlay');
+    if (modal) modal.classList.add('visible');
+    var existing = readConsent();
+    var toggle = document.getElementById('sn-cookie-toggle-analytics');
+    if (toggle) toggle.checked = existing ? (existing.analytics === 'granted') : false;
+  }
+  function hideModal() {
+    var modal = document.getElementById('sn-cookie-modal-overlay');
+    if (modal) modal.classList.remove('visible');
+  }
+  // Wire up buttons
+  document.addEventListener('DOMContentLoaded', function() {
+    var existing = readConsent();
+    if (existing && (existing.analytics === 'granted' || existing.analytics === 'denied')) {
+      // User has already made a choice; apply it silently and don't show banner
+      applyConsent(existing.analytics === 'granted');
+    } else {
+      showBanner();
+    }
+    var acceptBtn = document.getElementById('sn-cookie-accept');
+    var rejectBtn = document.getElementById('sn-cookie-reject');
+    var manageBtn = document.getElementById('sn-cookie-manage');
+    var modalAcceptBtn = document.getElementById('sn-cookie-modal-accept');
+    var modalRejectBtn = document.getElementById('sn-cookie-modal-reject');
+    var modalSaveBtn = document.getElementById('sn-cookie-modal-save');
+    var modalOverlay = document.getElementById('sn-cookie-modal-overlay');
+    if (acceptBtn) acceptBtn.addEventListener('click', function() { saveConsent(true); });
+    if (rejectBtn) rejectBtn.addEventListener('click', function() { saveConsent(false); });
+    if (manageBtn) manageBtn.addEventListener('click', function() { showModal(); });
+    if (modalAcceptBtn) modalAcceptBtn.addEventListener('click', function() { saveConsent(true); });
+    if (modalRejectBtn) modalRejectBtn.addEventListener('click', function() { saveConsent(false); });
+    if (modalSaveBtn) modalSaveBtn.addEventListener('click', function() {
+      var toggle = document.getElementById('sn-cookie-toggle-analytics');
+      saveConsent(toggle && toggle.checked);
+    });
+    if (modalOverlay) modalOverlay.addEventListener('click', function(e) {
+      if (e.target === modalOverlay) hideModal();
+    });
+    // Footer "Cookie settings" link support
+    document.querySelectorAll('.sn-cookie-settings-link').forEach(function(el) {
+      el.addEventListener('click', function(e) {
+        e.preventDefault();
+        showModal();
+      });
+    });
+  });
+  // Expose for manual triggering if needed
+  window.studionizaCookies = {
+    show: showModal,
+    reset: function() {
+      setCookie(COOKIE_NAME, '', -1);
+      window.location.reload();
+    }
+  };
+})();
+</script>
+<!-- END COOKIE CONSENT BANNER -->
+</body>
+</html>

@@ -1063,5 +1063,10 @@
     "slug": "faq-from-etsy-messages",
     "title": "Your Etsy Messages Are Your Shopify FAQ Page: How to Pull the Questions Before You Close the Shop",
     "url": "/journal/faq-from-etsy-messages/"
+  },
+  {
+    "slug": "import-etsy-products-to-shopify",
+    "title": "How to Import Etsy Products to Shopify: The Store Migration App, the CSV Route, and the Cleanup Nobody Mentions",
+    "url": "/journal/import-etsy-products-to-shopify/"
   }
 ]
