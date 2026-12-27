@@ -1480,4 +1480,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://studioniza.com/journal/gorgias-vs-tidio-vs-chatwoot/</loc>
+    <lastmod>2026-12-26T10:00:00+08:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studioniza.com/journal/judge-me-email-vs-mailchimp-vs-brevo/</loc>
+    <lastmod>2026-12-27T10:00:00+08:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
