@@ -1504,4 +1504,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://studioniza.com/journal/judge-me-vs-junip-shopify/</loc>
+    <lastmod>2026-12-30T10:00:00+08:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
